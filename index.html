@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plano de Upgrade - Felipe</title>
+</head>
+<body>
+    <h1>Plano de Upgrade - Felipe Gabriel Martins</h1>
+    <p>Opa! Meu nome é Felipe, tenho 13 anos, estou aprendendo a marcar em HTML e programar em Luau, e minha meta é sair daqui sabendo HTML, CSS e JS.</p>
+    <h2>Meu setup atual:</h2>
+    <ul>
+        <li>Processador: Ryzen 3 3200g</li>
+        <li>Memória Ram: 2x8GB 3200MT/s DDR4</li>
+        <li>Placa-mãe: Mancer A520M DX-V4</li>
+        <li>Fonte: TGT Enfield 500w</li>
+        <li>Cooler: Hawin VC-120</li>
+        <li>Gabinete: TGT Z10</li>
+        <li>SSD: MCR-RPRF-OEM de 240GB</li>
+        <li>Monitor: AOC Agon G50-24"</li>
+        <li>Mouse: Logitech MX Anywhere 3</li>
+        <li>Teclado: PCYES Arkeum White Ghost Switch Brown</li>
+        <li>Headset: Redragon H848</li>
+    </ul>
+
+    <h2>Ordem de compra das novas peças:</h2>
+    <ol>
+        <li>Filtro de linha iCLAMPER Energia 5</li>
+        <li>Fonte Corsair CX650</li>
+        <li>Gabinete Hayom GB1749</li>
+        <li>SSD M.2 de 500GB</li>
+        <li>Processador Ryzen 5 5600GT</li>
+    </ol>
+
+    <h2>Onde consultar peças:</h2>
+
+    <p><a target="_blank" href="https://www.pichau.com.br/">Pichau</a></p>
+    <p><a target="_blank" href="https://www.mercadolivre.com.br/">Mercado Livre</a></p>
+
+    <h2>Simulador de Economia</h2>
+
+    <p id="saldo">Você tem R$ 0 guardados.</p>
+    <button onclick="adicionarCem()">Guardar mais 100 reais</button>
+
+    <script>
+        let dinheiro = 0;
+
+        function adicionarCem() {
+            dinheiro += 100;
+            const text = document.getElementById("saldo");
+
+            if (dinheiro >= 2380) {
+                text.innerText = "Você tem R$ " + dinheiro + " guardados! - já dá pra comprar tudo!";
+            } else if (dinheiro >= 650) {
+                text.innerText = "Você tem R$ " + dinheiro + " guardados! - já dá pra comprar o filtro, a fonte e o gabinete!";
+            } else if (dinheiro >= 430) {
+                text.innerText = "Você tem R$ " + dinheiro + " guardados! - já dá pra comprar o filtro e a fonte!";
+            } else if (dinheiro >= 70) {
+                text.innerText = "Você tem R$ " + dinheiro + " guardados! - já dá pra comprar o filtro!";
+            } else {
+                text.innerText = "Você tem R$ " + dinheiro + " guardados!";
+            }
+        }
+    </script>
+</body>
+</html>
